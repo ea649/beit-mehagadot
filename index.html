@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>בית מההגדות · פסח פ״ז · שלהבות חב״ד</title>
+<link rel="preload" as="image" href="images/plakat2/house.webp">
+<link rel="preload" as="image" href="images/plakat2/bw.webp">
+<style>
+@font-face{font-family:T;src:url('fonts/FbTamlil-Regular.otf');font-weight:400;font-display:swap}
+@font-face{font-family:T;src:url('fonts/FbTamlil-Medium.otf');font-weight:500;font-display:swap}
+@font-face{font-family:T;src:url('fonts/FbTamlil-Bold.otf');font-weight:700;font-display:swap}
+@font-face{font-family:TC;src:url('fonts/FbTamlilCondensed-Black.otf');font-weight:900;font-display:swap}
+@font-face{font-family:Hand;src:url('fonts/OHElkanaNoylander-Regular.woff2') format('woff2');font-display:swap}
+:root{--ink:#3d2a80;--pink:#EE2F62;--yellow:#FCB916;--bar:60px}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{font-family:T,sans-serif;color:var(--ink);overflow:hidden;background:linear-gradient(#eaf7fc,#d3eef8) fixed}
+button,input{font:inherit;color:inherit}
+[hidden]{display:none!important}
+
+/* ---------- מסך הבית: הבית של הפלקט, על קרני הרקע של הדף בתכלת ---------- */
+.home{position:fixed;inset:0;overflow:hidden;display:flex;flex-direction:column;align-items:center;background:#e6f6fc}
+.home>*{position:relative}
+.bh{position:absolute!important;top:12px;right:18px;font:500 20px T;z-index:2}
+.home>.lg{height:clamp(40px,7.4vh,76px);width:auto;margin-top:1.3vh;z-index:2}
+.tap{font:700 clamp(18px,2.7vh,27px)/1.2 T;color:var(--ink);margin-top:1.1vh;z-index:2}
+.hw{--w:min(96vw,83vh);width:var(--w);aspect-ratio:1459/1449;margin-top:auto;left:calc(var(--w)*-.023);z-index:1}
+.rays{position:absolute;left:52.8%;top:33.3%;width:300vmax;height:300vmax;translate:-50% -50%;pointer-events:none;background:conic-gradient(from 90deg,#e6f6fc 0.0deg 4.5deg,#d2edf7 4.5deg 13.5deg,#e6f6fc 13.5deg 27.5deg,#d2edf7 27.5deg 40.5deg,#e6f6fc 40.5deg 52.5deg,#d2edf7 52.5deg 61.0deg,#e6f6fc 61.0deg 69.5deg,#d2edf7 69.5deg 78.0deg,#e6f6fc 78.0deg 86.5deg,#d2edf7 86.5deg 95.0deg,#e6f6fc 95.0deg 103.5deg,#d2edf7 103.5deg 112.0deg,#e6f6fc 112.0deg 120.5deg,#d2edf7 120.5deg 129.0deg,#e6f6fc 129.0deg 141.0deg,#d2edf7 141.0deg 153.0deg,#e6f6fc 153.0deg 166.0deg,#d2edf7 166.0deg 180.0deg,#e6f6fc 180.0deg 192.0deg,#d2edf7 192.0deg 203.0deg,#e6f6fc 203.0deg 213.0deg,#d2edf7 213.0deg 224.0deg,#e6f6fc 224.0deg 236.0deg,#d2edf7 236.0deg 249.0deg,#e6f6fc 249.0deg 262.0deg,#d2edf7 262.0deg 273.0deg,#e6f6fc 273.0deg 287.5deg,#d2edf7 287.5deg 299.5deg,#e6f6fc 299.5deg 311.5deg,#d2edf7 311.5deg 322.5deg,#e6f6fc 322.5deg 333.5deg,#d2edf7 333.5deg 346.5deg,#e6f6fc 346.5deg 360.0deg)}
+.house{position:absolute;inset:0;width:100%;height:100%;border:0;background:none;cursor:pointer;-webkit-tap-highlight-color:transparent;outline:none;transition:transform .3s cubic-bezier(.2,.9,.3,1.4);animation:breathe 4.4s ease-in-out infinite;transform-origin:52% 100%}
+.house:hover,.house:focus-visible{transform:scale(1.025)}.house:active{transform:scale(.98)}
+.house img{display:block;width:100%;height:100%}
+@keyframes breathe{0%,100%{scale:1 1}50%{scale:1.004 1.012}}
+.hfam{position:absolute;left:34.5%;width:35.6%;bottom:5.3%;font:700 calc(var(--w)*.043)/1 T;color:#111;text-align:center;white-space:nowrap;overflow:hidden}
+
+/* ---------- הפלקט ---------- */
+.pk{position:fixed;inset:0}
+.bar{height:var(--bar);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:0 16px}
+.back{border:0;cursor:pointer;background:var(--ink);color:#fff;border-radius:99px;font:700 18px/1 T;padding:12px 20px 12px;white-space:nowrap}
+.back:focus-visible,.n:focus-visible,.st:focus-visible{outline:4px solid var(--pink);outline-offset:3px}
+.msg{font:700 21px/1.15 T;text-align:center;flex:1}
+.cnt{font:700 18px/1 T;white-space:nowrap;min-width:92px;text-align:left}
+.scr{position:absolute;inset:var(--bar) 0 0;overflow:auto;display:flex;direction:ltr;padding:0 0 14px;-webkit-overflow-scrolling:touch}
+.sheet{--sw:min(calc(100vw - 28px),calc((100vh - var(--bar) - 16px)*1.4061));position:relative;flex:none;margin:auto;width:var(--sw);aspect-ratio:5315/3780;background:#fff;box-shadow:0 10px 30px rgba(40,100,130,.28);overflow:hidden;user-select:none}
+.sheet>img,.sheet>svg{position:absolute;display:block;pointer-events:none}
+.full{inset:0;width:100%;height:100%}
+.wl{left:0;top:87.44%;width:100%;height:12.56%;mix-blend-mode:multiply}
+.wl path{transition:opacity .8s}
+.lay{opacity:0;transition:opacity .9s ease}
+.lay.on{opacity:1}
+.st{position:absolute;border:0;background:none;cursor:pointer;opacity:0;visibility:hidden;transform:scale(1.7) rotate(9deg);transition:none;-webkit-tap-highlight-color:transparent;padding:0}
+.st img{display:block;width:100%;height:100%;pointer-events:none}
+.st.on{opacity:1;visibility:visible;transform:none}
+.st.new{animation:stick .6s cubic-bezier(.3,1.5,.5,1) .55s backwards}
+@keyframes stick{from{opacity:0;transform:scale(2.1) rotate(14deg)}60%{opacity:1}}
+.n{position:absolute;translate:-50% -50%;width:max(calc(var(--sw)*.044),36px);aspect-ratio:1;border-radius:50%;cursor:pointer;display:grid;place-items:center;font:900 max(calc(var(--sw)*.029),23px)/1 TC;padding-top:.09em;border:max(calc(var(--sw)*.0024),2.5px) solid #111;background:#fff;color:#111;-webkit-tap-highlight-color:transparent;transition:transform .2s;outline-color:transparent}
+.n:hover{transform:scale(1.12)}
+.n.lock{color:#6a6a72;border-color:#6a6a72}
+.n.open,.n.today{background:var(--yellow)}
+.n.today{animation:hop 1.2s ease-in-out infinite;z-index:3}
+.n.today::after{content:"";position:absolute;inset:-22%;border-radius:50%;border:4px solid var(--pink);animation:ring 1.6s ease-out infinite}
+@keyframes hop{0%,100%{transform:none}45%{transform:translateY(-14%) scale(1.12)}}
+@keyframes ring{from{opacity:1;scale:.8}to{opacity:0;scale:1.45}}
+.fam{position:absolute;left:39.9%;width:19.8%;top:92.2%;height:4.1%;border:0;background:none;outline:none;text-align:center;font:700 calc(var(--sw)*.021)/1 T;color:#111;direction:rtl}
+.fam:focus{background:rgba(252,185,22,.25);border-radius:8px}
+
+/* ---------- המשימה ---------- */
+dialog{border:0;background:none;margin:auto;width:min(94vw,880px);max-width:none;max-height:96vh;overflow:auto;color:var(--ink);padding:26px 14px 16px}
+dialog::backdrop{background:rgba(16,52,84,.62);backdrop-filter:blur(5px)}
+dialog[open]{animation:pop .42s cubic-bezier(.2,.9,.3,1.25)}
+@keyframes pop{from{opacity:0;transform:scale(.75) rotate(-2deg)}}
+.card{position:relative;border-radius:38px;background:linear-gradient(#fffdf6,#fff3d3);border:10px solid #16b3c4;box-shadow:0 12px 0 #0b7f8d,0 30px 50px rgba(0,30,60,.45),inset 0 0 0 4px rgba(255,255,255,.8);padding:34px 38px 34px;display:grid;grid-template-columns:250px 1fr;gap:8px 32px;align-items:center}
+.card .art{grid-row:1/4;display:grid;place-items:center}
+.card .art img{max-width:250px;max-height:290px;width:auto;height:auto;filter:drop-shadow(0 12px 10px rgba(60,40,10,.3))}
+.pw{position:relative;display:block}.pw .lbl{font-size:calc(var(--k,20)*1px)!important}
+.card .day{justify-self:start;font:700 24px/1 T;color:#fff;background:var(--pink);border-radius:99px;padding:11px 22px 11px;box-shadow:0 5px 0 #a8163f}
+.card h2{font:900 58px/1 TC;margin-top:8px}
+.card p.task{font:500 31px/1.3 T;text-wrap:balance}
+.go{grid-column:1/-1;justify-self:center;margin-top:18px;border:0;cursor:pointer;font:700 32px/1 T;color:#fff;padding:21px 52px 21px;border-radius:99px;background:linear-gradient(#7bd35f,#3fa33c);box-shadow:0 8px 0 #246f27,0 16px 20px rgba(0,60,20,.3),inset 0 4px 6px rgba(255,255,255,.55);transition:transform .12s,box-shadow .12s}
+.go:hover{transform:translateY(-2px)}.go:active{transform:translateY(6px);box-shadow:0 2px 0 #246f27}
+.x{position:absolute;top:-24px;left:-14px;width:58px;height:58px;border-radius:50%;border:0;cursor:pointer;background:linear-gradient(#ff7d7d,#e23b4e);box-shadow:0 5px 0 #9c1a30;display:grid;place-items:center}
+.x svg{width:24px;height:24px}
+.x:focus-visible,.go:focus-visible{outline:4px solid var(--yellow);outline-offset:3px}
+.now{grid-column:1/-1;display:none;grid-template-columns:1fr 1fr;gap:16px;margin-top:16px}
+.fin .now{display:grid}.fin .go{display:none}
+.now>div{border-radius:24px;padding:18px 20px 20px;text-align:center;background:#d9f5f8;font:500 23px/1.25 T}
+.now>div+div{background:#ffe3ea}
+.now b{display:block;font:900 32px/1.05 TC;margin-bottom:6px}
+.now svg{height:84px;max-width:100%;margin:10px auto 0;display:block;filter:drop-shadow(0 4px 3px rgba(0,0,0,.25))}
+.toast{position:fixed;left:50%;bottom:26px;translate:-50% 220%;z-index:50;font:700 24px/1.2 T;color:#fff;background:var(--ink);padding:18px 28px 17px;border-radius:99px;box-shadow:0 6px 0 #21134f;transition:translate .35s;text-align:center;width:max-content;max-width:92vw}
+.toast.on{translate:-50% 0}
+.prev{position:fixed;bottom:8px;left:8px;z-index:40;background:var(--ink);color:#fff;border-radius:99px;padding:6px 14px 8px;font:500 15px T;display:flex;gap:8px;align-items:center;opacity:.92}
+.prev select{font:700 15px T;color:var(--ink);border:0;border-radius:99px;padding:3px 10px}
+.prev[hidden]{display:none}
+
+
+/* ---------- טלפון ---------- */
+@media (max-aspect-ratio:1/1){.sheet{--sw:max(100vw,calc((100vh - var(--bar) - 16px)*1.4061));--sw:max(100vw,calc((100dvh - var(--bar) - 16px)*1.4061))}.cnt{display:none}.msg{font-size:17px;text-align:left}.back{font-size:16px;padding:11px 15px 11px}.bar{padding:0 10px}}
+@media (max-height:500px) and (min-aspect-ratio:1/1){:root{--bar:46px}.sheet{--sw:calc(100vw - 20px)}.back{padding:7px 16px 10px}.hw{--w:80vh}}
+@media (max-height:760px) and (min-width:641px){dialog{padding:24px 14px 12px}.card{padding:20px 32px 22px;border-width:8px;gap:4px 28px}.card h2{font-size:48px;margin-top:2px}.card p.task{font-size:27px}.card .art img{max-height:215px}.go{font-size:28px;padding:14px 46px 18px;margin-top:10px}.now{margin-top:10px}.now>div{padding:12px 16px 14px;font-size:20px}.now svg{height:62px}}
+@media (max-width:640px){
+  .card{grid-template-columns:1fr;padding:26px 18px 24px;gap:10px;border-width:7px;border-radius:30px;text-align:center}
+  .card .art{grid-row:auto}.card .art img{max-height:170px;max-width:210px}
+  .card .day{justify-self:center;font-size:20px}
+  .card h2{font-size:44px;margin-top:2px}.card p.task{font-size:24px}
+  .go{font-size:27px;padding:15px 44px 19px;margin-top:8px}
+  .now{gap:10px}.now>div{padding:14px 8px;font-size:17px}.now b{font-size:24px}.now svg{height:58px}
+  .x{left:-6px;top:-20px;width:50px;height:50px}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (max-width:640px){.fin .art img{max-height:104px}.fin.card{padding-top:22px;gap:8px}}
+@media (max-aspect-ratio:1/1){.hw{--w:94vw;margin:auto 0;left:0}.tap{order:3;margin:0 0 5vh;font-size:22px}.home~.prev{bottom:auto;top:66px}}
+</style>
+</head>
+<body>
+<main class="home" id="home">
+  <div class="bh">ב״ה</div>
+  <img class="lg" src="images/shalhevet-logo_color.png" alt="שלהבות חב״ד">
+  <p class="tap">לוחצים על הבית ונכנסים</p>
+  <div class="hw"><i class="rays"></i><button class="house" id="house" aria-label="בית מההגדות. לחיצה פותחת את הפלקט">
+    <img src="images/plakat2/house.webp" alt=""><span class="hfam" id="hf"></span></button></div>
+</main>
+<section class="pk" id="pk" hidden aria-label="הפלקט">
+  <div class="bar"><button class="back" id="back">חזרה לבית</button><p class="msg" id="msg"></p><span class="cnt" id="cnt"></span></div>
+  <div class="scr" id="scr"><div class="sheet" id="sheet"><input class="fam" id="fam" maxlength="18" aria-label="שם המשפחה" autocomplete="off"></div></div>
+</section>
+<dialog id="dlg" aria-labelledby="dT"><div class="card" id="card">
+  <button class="x" id="dX" aria-label="סגירה"><svg viewBox="0 0 24 24"><path d="M4 4 20 20M20 4 4 20" stroke="#fff" stroke-width="5" stroke-linecap="round"/></svg></button>
+  <div class="art"><span class="pw"><img id="dI" alt=""></span></div>
+  <span class="day" id="dD"></span><h2 id="dT"></h2><p class="task" id="dP"></p>
+  <button class="go" id="dG">ביצעתי!</button>
+  <div class="now"><div><b>מדביקים</b><span id="dS"></span></div><div><b>צובעים</b><span id="dC"></span><span id="dV"></span></div></div>
+</div></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<label class="prev" id="prev" hidden>תצוגה לבדיקה: <select id="pd"></select></label>
+
+<script src="wall-data.js"></script>
+<script src="plakat-data.js"></script>
+<script>
+/* ===== 12 הימים. נוסח המשימות מהמסמך של דבורי; החפץ והמדבקה לפי גיליון המדבקות הסופי =====
+   open = היום שבו המספר נפתח (שנה-חודש-יום). לשינוי תאריך משנים רק כאן. */
+const DAYS=[
+ {open:'2027-04-14',t:'ניקיון כיסים',p:'בדקתי, ניערתי וניקיתי מחמץ את כל הכיסים שבבגדים!',s:'את 10 כדורי נייר הכסף, איפה שתבחרו בצד ימין של הפלקט'},
+ {open:'2027-04-15',t:'ניקיון התיק',p:'רוקנתי, ניקיתי וסידרתי את התיק כדי שיהיה לי נעים לחזור אחרי החג!',s:'את הילקוט "נקי מחמץ!", על הספסל ליד המטרייה'},
+ {open:'2027-04-16',t:'ניקיון המשחקים',p:'ניקיתי והברקתי את המשחקים שלי, האופניים, הקורקינט או הגלגליות לפסח!',s:'את הפתק "נקי לפסח", על ארון המטבח'},
+ {open:'2027-04-18',t:'מצה',p:'למדתי על המצה השמורה ועזרתי להכין משהו לקראת החג!',s:'את המצה העגולה, ביד של הבית'},
+ {open:'2027-04-19',t:'הגדה',p:'בחרתי קטע אהוב מההגדה לשתף בשולחן הסדר ובדקתי שיש הגדה שמוכנה עבורי!',s:'את ההגדה הפתוחה, ביד של הבית'},
+ {open:'2027-04-20',t:'בדיקת חמץ',p:'עזרתי להכין נר, נוצה וכף עץ והצטרפתי לבדיקת החמץ!',s:'את הנר, הנוצה וכף העץ, ביד של הבית'},
+ {open:'2027-04-21',t:'שריפת חמץ',p:'האם ידוע לך איפה עורכים שרפת חמץ בשכונה שלנו?',s:'את האש, מעל החבית'},
+ {open:'2027-04-23',t:'ליל הסדר',p:'כמה כוסות שתיתי? מי אמר "מה נשתנה"?',s:'את היד עם ארבע הכוסות, על היד שמחזיקה כוס אחת'},
+ {open:'2027-04-25',t:'מה נשתנה',p:'להגיד "מה נשתנה" לכל המשפחה!',s:'את הילד, על הכיסא ליד שולחן הסדר'},
+ {open:'2027-04-26',t:'יחס טוב לאחים',p:'וויתרתי, שיתפתי או החמאתי היום לאח או לאחות!',s:'את מדפי המשחקים המסודרים, בתוך הארון'},
+ {open:'2027-04-27',t:'חברות ואיחול חג שמח',p:'בירכתי ב"חג שמח" והתעניינתי בשלום חבר/ה, שכן/ה או סבא וסבתא!',s:'את "זמן מסך", על מסך המחשב'},
+ {open:'2027-04-29',t:'בילוי משפחתי',p:'נהניתי מבילוי משפחתי בחול המועד ואמרתי תודה על נס או דבר טוב שקרה לי השנה!',s:'את תיק הטיולים, על עמוד המתלים'}
+];
+const COLORS=['#e03131','#2b8a3e','#f08c00','#3b5bdb','#e8c400','#7b2cbf','#15aabf','#d6336c','#74b816','#a0522d','#5c9ded','#ff8fab'];
+/* מקום המספר על הפלקט, באחוזים [ימינה, למטה] */
+const NUM={1:[76.9,14.6],2:[91.2,23.4],3:[91.5,56.5],4:[70.9,48.6],5:[69.4,67.6],6:[69.4,34.5],7:[79.1,71.2],8:[29,37.6],9:[26.8,16.4],10:[10.2,36],11:[10.1,65.8],12:[20.4,38.5]};
+
+/* ===== מצב: תאריך, מה הושלם. ‎?day=5 בכתובת = תצוגה לבדיקה ===== */
+const $=id=>document.getElementById(id), sheet=$('sheet');
+const q=new URLSearchParams(location.search).get('day'), PREVIEW=q!==null;
+const store={get(k){try{return localStorage.getItem(k)}catch(e){return null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){}}};
+const KEY=PREVIEW?'pesach87-prev2':'pesach87-done';
+const iso=d=>`${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,'0')}-${String(d.getDate()).padStart(2,'0')}`;
+const today=()=>PREVIEW?Math.max(0,Math.min(12,+q||0)):DAYS.filter(o=>o.open<=iso(new Date())).length;
+const before=n=>Array.from({length:Math.max(0,n-1)},(_,i)=>i+1);
+let done=new Set(JSON.parse(store.get(KEY)||(PREVIEW?JSON.stringify(before(today())):'[]')));
+const state=d=>done.has(d)?'done':d===today()?'today':d<today()?'open':'lock';
+const HE=o=>{const[,m,d]=o.split('-');return `${+d}.${+m}`};
+
+/* ===== בניית הפלקט: שחור-לבן, מעליו שכבת צבע ומדבקה לכל יום ===== */
+const IMG='images/plakat2/', at=(e,[x,y,w,h])=>{e.style.cssText+=`left:${x}%;top:${y}%;width:${w}%;height:${h}%`};
+const pic=(src,cls,box)=>{const i=new Image();i.decoding='async';i.alt='';i.className=cls;i.dataset.src=IMG+src;if(box)at(i,box);return i};
+const add=e=>sheet.insertBefore(e,$('fam'));
+const bw=pic('bw.webp','full');bw.decoding='sync';bw.alt='הפלקט של בית מההגדות';add(bw);
+const fin=pic('done.webp','full lay');add(fin);
+add((()=>{const d=document.createElement('div');d.innerHTML=`<svg class="wl" viewBox="0 0 900 80.4" preserveAspectRatio="none" aria-hidden="true">${WALL.on.flat().map(([n,p])=>`<path data-w="${n}" d="${p}" fill="${COLORS[n-1]}" fill-opacity=".88"/>`).join('')}</svg>`;return d.firstChild})());
+for(const d in POS.col){const e=pic(`c${d}.webp`,'lay',POS.col[d]);e.dataset.c=d;add(e)}
+const sticker=(d,src,box,dl)=>{const b=document.createElement('button');b.className='st';b.dataset.day=b.dataset.s=d;at(b,box);b.style.animationDelay=`${.55+dl}s`;b.setAttribute('aria-label',`יום ${d}: ${DAYS[d-1].t}, הושלם`);b.append(pic(src,''));add(b);return b};
+for(const d in POS.st)sticker(+d,`s${d}.webp`,POS.st[d],0);
+POS.foil.forEach((b,i)=>{const e=sticker(1,'foil.webp',b,i*.09);if(i)e.tabIndex=-1});
+for(const d in NUM){const b=document.createElement('button');b.className='n';b.dataset.day=b.dataset.n=d;b.textContent=d;b.style.left=NUM[d][0]+'%';b.style.top=NUM[d][1]+'%';add(b)}
+
+function render(fresh){
+ const t=today(),all=done.size===12;
+ sheet.querySelectorAll('[data-src]').forEach(i=>{const d=+(i.dataset.c||i.closest('.st')?.dataset.s||0);if(d?done.has(d):i!==fin||all){i.src=i.dataset.src;i.removeAttribute('data-src')}});
+ fin.classList.toggle('on',all);
+ sheet.querySelectorAll('[data-c]').forEach(e=>e.classList.toggle('on',done.has(+e.dataset.c)));
+ sheet.querySelectorAll('.st').forEach(e=>{const d=+e.dataset.s;e.classList.toggle('on',done.has(d));e.classList.toggle('new',d===fresh)});
+ sheet.querySelectorAll('[data-w]').forEach(e=>e.style.opacity=done.has(+e.dataset.w)?1:0);
+ sheet.querySelectorAll('.n').forEach(e=>{const n=+e.dataset.n,s=state(n);e.className='n '+s;e.hidden=s==='done';e.setAttribute('aria-label',s==='lock'?`יום ${n}, עוד לא נפתח`:`יום ${n}: ${DAYS[n-1].t}`)});
+ $('msg').textContent=t<1?`מתחילים ב־${HE(DAYS[0].open)}`:all?'כל הכבוד! הבית מוכן לפסח':done.has(t)?`יום ${t} הושלם, כל הכבוד!`:`היום יום ${t}: מחפשים את המספר ולוחצים`;
+ $('cnt').textContent=done.size?`${done.size} מתוך 12`:'';
+}
+/* ===== מעבר בין הבית לפלקט ===== */
+function view(){const p=location.hash==='#plakat';$('home').hidden=p;$('pk').hidden=!p;if(p){render();const t=today();if(t)focusOn(NUM[t],'auto')}}
+const focusOn=([x],b)=>{const s=$('scr');s.scrollTo({left:sheet.offsetWidth*x/100-s.clientWidth/2,behavior:b})};
+$('house').onclick=()=>{location.hash='plakat'};
+$('back').onclick=()=>{location.hash=''};
+addEventListener('hashchange',view);
+
+let cur=0,tt;const dlg=$('dlg'),card=$('card');
+const say=m=>{const e=$('toast');e.textContent=m;e.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>e.classList.remove('on'),3200)};
+function openDay(n){cur=n;const o=DAYS[n-1],g=WALL.shapes[n-1],k=WALL.on.flat().filter(a=>a[0]===n).length;
+ $('dI').src=IMG+(n===1?'foil':'s'+n)+'.webp';$('dD').textContent='יום '+n;$('dT').textContent=o.t;$('dP').textContent=o.p;$('dS').textContent=o.s;
+ $('dC').textContent=`בחומה את כל הצורות האלה (${k}), גם כשהן מסובבות או הפוכות`;
+ const W=g[0].length,H=g.length;let r='';g.forEach((row,y)=>[...row].forEach((c,x)=>{if(c==='#')r+=`<rect x="${x*20+1}" y="${y*20+1}" width="20" height="20" rx="3" fill="${COLORS[n-1]}" stroke="#2b2140" stroke-width="1.6"/>`}));
+ $('dV').innerHTML=`<svg viewBox="0 0 ${W*20+2} ${H*20+2}" role="img" aria-label="הצורה של היום">${r}</svg>`;
+ card.classList.toggle('fin',done.has(n));dlg.showModal()}
+sheet.addEventListener('click',e=>{const b=e.target.closest('[data-day]');if(!b)return;const n=+b.dataset.day;
+ state(n)==='lock'?say(`יום ${n} ייפתח ב־${HE(DAYS[n-1].open)}`):openDay(n)});
+$('dG').onclick=()=>{done.add(cur);store.set(KEY,JSON.stringify([...done]));dlg.close();render(cur);focusOn(NUM[cur],'smooth');
+ say(done.size===12?'כל הכבוד! כל הפלקט צבעוני!':'כל הכבוד! לוחצים על המדבקה ורואים מה מדביקים וצובעים בבית')};
+$('dX').onclick=()=>dlg.close();dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+const fam=$('fam'),hf=()=>$('hf').textContent=fam.value;fam.value=store.get('pesach87-family')||'';hf();fam.oninput=()=>{store.set('pesach87-family',fam.value);hf()};
+if(PREVIEW){$('prev').hidden=false;$('pd').innerHTML=Array.from({length:13},(_,i)=>`<option value="${i}">${i?'יום '+i:'לפני הפתיחה'}</option>`).join('');$('pd').value=today();
+ $('pd').onchange=e=>{const n=+e.target.value;store.set(KEY,JSON.stringify(before(n)));location.search='?day='+n}}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)render()});
+render();view();
+</script>
+</body>
+</html>
